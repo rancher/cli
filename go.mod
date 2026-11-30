@@ -1,8 +1,6 @@
 module github.com/rancher/cli
 
-go 1.27.3
-
-toolchain go1.27.4
+go 1.27.4
 
 replace (
 	k8s.io/api => k8s.io/api v0.37.2
@@ -15,8 +13,8 @@ replace (
 
 require (
 	github.com/rancher/norman v0.10.2
-	github.com/rancher/rancher/pkg/apis v0.0.0-20261111150202-ae878da0d3aa
-	github.com/rancher/rancher/pkg/client v0.0.0-20261111150202-ae878da0d3aa
+	github.com/rancher/rancher/pkg/apis v0.0.0-20261130142006-f8f1c1deec3b
+	github.com/rancher/rancher/pkg/client v0.0.0-20261130142006-f8f1c1deec3b
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
 	github.com/tidwall/gjson v1.20.0
@@ -24,9 +22,9 @@ require (
 	golang.org/x/exp v0.0.0-20260410095643-746e56fc9e2f
 	golang.org/x/oauth2 v0.37.0
 	golang.org/x/sync v0.25.0
-	golang.org/x/sys v0.49.0
-	golang.org/x/term v0.47.0
-	golang.org/x/text v0.43.0
+	golang.org/x/sys v0.50.0
+	golang.org/x/term v0.48.0
+	golang.org/x/text v0.44.0
 	k8s.io/client-go v12.0.0+incompatible
 	sigs.k8s.io/yaml v1.6.0
 )
@@ -65,11 +63,11 @@ require (
 	github.com/prometheus/client_model v0.6.2 // indirect
 	github.com/prometheus/common v0.70.0 // indirect
 	github.com/prometheus/procfs v0.21.1 // indirect
-	github.com/rancher/aks-operator v1.16.0-rc.7 // indirect
-	github.com/rancher/ali-operator v1.16.0-rc.3 // indirect
-	github.com/rancher/eks-operator v1.16.0-rc.6 // indirect
-	github.com/rancher/fleet/pkg/apis v0.17.0-rc.1 // indirect
-	github.com/rancher/gke-operator v1.16.0-rc.5 // indirect
+	github.com/rancher/aks-operator v1.16.0 // indirect
+	github.com/rancher/ali-operator v1.16.0 // indirect
+	github.com/rancher/eks-operator v1.16.0 // indirect
+	github.com/rancher/fleet/pkg/apis v0.17.0 // indirect
+	github.com/rancher/gke-operator v1.16.0 // indirect
 	github.com/rancher/lasso v0.2.10 // indirect
 	github.com/rancher/wrangler/v3 v3.8.0 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
