@@ -3,12 +3,12 @@ module github.com/rancher/cli
 go 1.26.11
 
 replace (
-	k8s.io/api => k8s.io/api v0.36.6
-	k8s.io/apimachinery => k8s.io/apimachinery v0.36.6
-	k8s.io/apiserver => k8s.io/apiserver v0.36.6
-	k8s.io/client-go => k8s.io/client-go v0.36.6
-	k8s.io/component-base => k8s.io/component-base v0.36.6
-	k8s.io/kubernetes => k8s.io/kubernetes v1.36.6
+	k8s.io/api => k8s.io/api v0.36.7
+	k8s.io/apimachinery => k8s.io/apimachinery v0.36.7
+	k8s.io/apiserver => k8s.io/apiserver v0.36.7
+	k8s.io/client-go => k8s.io/client-go v0.36.7
+	k8s.io/component-base => k8s.io/component-base v0.36.7
+	k8s.io/kubernetes => k8s.io/kubernetes v1.36.7
 )
 
 require (
@@ -81,8 +81,8 @@ require (
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
-	k8s.io/api v0.36.6 // indirect
-	k8s.io/apimachinery v0.36.6 // indirect
+	k8s.io/api v0.36.7 // indirect
+	k8s.io/apimachinery v0.36.7 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9ee9ad // indirect
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd // indirect
