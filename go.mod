@@ -1,6 +1,6 @@
 module github.com/rancher/cli
 
-go 1.26.11
+go 1.26.12
 
 replace (
 	github.com/google/gnostic-models => github.com/google/gnostic-models v0.6.9
