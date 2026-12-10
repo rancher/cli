@@ -12,7 +12,7 @@ jobs:
       id-token: write # needed for the Vault authentication
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/rancher/ci-image/go1.27:1.27.4
+      image: ghcr.io/rancher/ci-image/go1.27:1.27.5
 
     steps:
     - name: Checkout Repo
