@@ -18,8 +18,8 @@ replace (
 require (
 	github.com/ghodss/yaml v1.0.0
 	github.com/rancher/norman v0.6.3
-	github.com/rancher/rancher/pkg/apis v0.0.0-20261124222602-bb13dfb30b85
-	github.com/rancher/rancher/pkg/client v0.0.0-20261124222602-bb13dfb30b85
+	github.com/rancher/rancher/pkg/apis v0.0.0-20261214170422-9824fac99053
+	github.com/rancher/rancher/pkg/client v0.0.0-20261214170422-9824fac99053
 	github.com/sirupsen/logrus v1.9.4
 	github.com/stretchr/testify v1.12.1
 	github.com/tidwall/gjson v1.17.0
@@ -60,13 +60,13 @@ require (
 	github.com/prometheus/client_model v0.6.1 // indirect
 	github.com/prometheus/common v0.62.0 // indirect
 	github.com/prometheus/procfs v0.15.1 // indirect
-	github.com/rancher/aks-operator v1.12.15 // indirect
-	github.com/rancher/eks-operator v1.12.15 // indirect
-	github.com/rancher/fleet/pkg/apis v0.13.18 // indirect
-	github.com/rancher/gke-operator v1.12.16 // indirect
+	github.com/rancher/aks-operator v1.12.16 // indirect
+	github.com/rancher/eks-operator v1.12.16 // indirect
+	github.com/rancher/fleet/pkg/apis v0.13.19 // indirect
+	github.com/rancher/gke-operator v1.12.17 // indirect
 	github.com/rancher/lasso v0.2.5 // indirect
 	github.com/rancher/rke v1.8.0 // indirect
-	github.com/rancher/wrangler/v3 v3.3.5 // indirect
+	github.com/rancher/wrangler/v3 v3.3.6 // indirect
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
 	github.com/spf13/pflag v1.0.6 // indirect
 	github.com/tidwall/match v1.1.1 // indirect
