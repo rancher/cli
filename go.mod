@@ -14,8 +14,8 @@ replace (
 require (
 	github.com/ghodss/yaml v1.0.0
 	github.com/rancher/norman v0.9.14
-	github.com/rancher/rancher/pkg/apis v0.0.0-20261214163013-51344d6062ea
-	github.com/rancher/rancher/pkg/client v0.0.0-20261214163013-51344d6062ea
+	github.com/rancher/rancher/pkg/apis v0.0.0-20261216223305-52d9a1c9945a
+	github.com/rancher/rancher/pkg/client v0.0.0-20261216223305-52d9a1c9945a
 	github.com/sirupsen/logrus v1.10.0
 	github.com/stretchr/testify v1.12.1
 	github.com/tidwall/gjson v1.19.0
